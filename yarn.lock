@@ -9,14 +9,14 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@joltdesign/db-find-replace@workspace:."
   dependencies:
-    "@joltdesign/scripts": "npm:^2.7.0"
+    "@joltdesign/scripts": "npm:^2.7.1"
     npm-run-all2: "npm:^9.1.0"
   languageName: unknown
   linkType: soft
 
-"@joltdesign/scripts@npm:^2.7.0":
-  version: 2.7.0
-  resolution: "@joltdesign/scripts@npm:2.7.0"
+"@joltdesign/scripts@npm:^2.7.1":
+  version: 2.7.1
+  resolution: "@joltdesign/scripts@npm:2.7.1"
   dependencies:
     ansis: "npm:^4.5.0"
     change-case: "npm:^5.4.4"
@@ -30,7 +30,7 @@ __metadata:
     zod: "npm:^4.6.7"
   bin:
     jolt: ./bin/jolt.js
-  checksum: 10c0/b4038766c7f8b9b5706bf9add34070638757a26213c07bcf1ec06d17307b9eec2a8bb24085d7781449d2173d3863a8ebb8bbb1f850458d351a056a4e8b7ff694
+  checksum: 10c0/a8b8ca6bb67f5085e16a95039bd2ebae0e3f86de32989b4f10aecea419739512b5384e0ef3fd662c9104dc568eed0a9f44922ea713dd54048c4f1b44dc4bd6fc
   languageName: node
   linkType: hard
 
