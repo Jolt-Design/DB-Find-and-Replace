@@ -9,14 +9,14 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@joltdesign/db-find-replace@workspace:."
   dependencies:
-    "@joltdesign/scripts": "npm:^2.6.0"
+    "@joltdesign/scripts": "npm:^2.7.0"
     npm-run-all2: "npm:^9.1.0"
   languageName: unknown
   linkType: soft
 
-"@joltdesign/scripts@npm:^2.6.0":
-  version: 2.6.0
-  resolution: "@joltdesign/scripts@npm:2.6.0"
+"@joltdesign/scripts@npm:^2.7.0":
+  version: 2.7.0
+  resolution: "@joltdesign/scripts@npm:2.7.0"
   dependencies:
     ansis: "npm:^4.5.0"
     change-case: "npm:^5.4.4"
@@ -26,10 +26,11 @@ __metadata:
     object-resolve-path: "npm:^1.1.1"
     typanion: "npm:^3.14.0"
     which: "npm:^7.0.0"
+    yaml: "npm:^2.9.1"
     zod: "npm:^4.6.7"
   bin:
     jolt: ./bin/jolt.js
-  checksum: 10c0/00405210f80795f81be1a64bfb39f03eb8aff032c9c0485a1f4d5501a2c4eff62b6889f498cb9a924241fb0b3c7d947c5e0ac515f4d8a4f19a3f206bee9424d4
+  checksum: 10c0/b4038766c7f8b9b5706bf9add34070638757a26213c07bcf1ec06d17307b9eec2a8bb24085d7781449d2173d3863a8ebb8bbb1f850458d351a056a4e8b7ff694
   languageName: node
   linkType: hard
 
@@ -366,6 +367,15 @@ __metadata:
   bin:
     node-which: bin/which.js
   checksum: 10c0/ca0b54f198f78bbc4b7c02e34bda8d335cb352e0adb4cbca1c37b1a957af3a879a82c4c27ca6525bc942f548d8b64f816ef6528360af9f3de55ffb9b979b620d
+  languageName: node
+  linkType: hard
+
+"yaml@npm:^2.9.1":
+  version: 2.9.1
+  resolution: "yaml@npm:2.9.1"
+  bin:
+    yaml: bin.mjs
+  checksum: 10c0/9d06676ef02b89559a8b10a71882bd2cdae81e8393dc8dbc871615c3259475d9609ad973d19cb3c9e71e72d6206e3d1e7aa241c7e55f3d16fd2e77db305827d6
   languageName: node
   linkType: hard
 
